@@ -1,0 +1,7 @@
+{
+    "product_id": {"S": "P001"},
+    "name": {"S": "Laptop"},
+    "price": {"N": "999.99"},
+    "quantity": {"N": "100"},
+    "category": {"S": "Electronics"}
+}
