@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": {"S": "P001"},
+    "name": {"S": "Wireless Mouse"},
+    "price": {"N": "29.99"},
+    "quantity": {"N": "150"},
+    "category": {"S": "Electronics"}
+  },
+  {
+    "product_id": {"S": "P002"},
+    "name": {"S": "Bluetooth Headphones"},
+    "price": {"N": "59.99"},
+    "quantity": {"N": "80"},
+    "category": {"S": "Electronics"}
+  },
+  {
+    "product_id": {"S": "P003"},
+    "name": {"S": "Coffee Maker"},
+    "price": {"N": "89.99"},
+    "quantity": {"N": "40"},
+    "category": {"S": "Home Appliances"}
+  },
+  {
+    "product_id": {"S": "P004"},
+    "name": {"S": "Yoga Mat"},
+    "price": {"N": "19.99"},
+    "quantity": {"N": "200"},
+    "category": {"S": "Fitness"}
+  },
+  {
+    "product_id": {"S": "P005"},
+    "name": {"S": "Smartphone Stand"},
+    "price": {"N": "14.99"},
+    "quantity": {"N": "300"},
+    "category": {"S": "Accessories"}
+  }
+]
